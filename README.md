@@ -43,4 +43,4 @@
 - 📫 Feel free to reach out or check out my projects below!
 
   
-  [!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.donationalerts.com/r/edvardcode)
+  [!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://donatex.gg/donate/edvardcode)
