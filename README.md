@@ -1,46 +1,43 @@
 <h1 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello!+👋;My+name+is+EdvardCode.;Glad+to+see+you!&center=true&size=30">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello;My+name+is+EdvardCode;Frontend+Developer;Node.js+Enthusiast&center=true&size=30&width=400&height=50">
   </a>
 </h1>
 
-###
-
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cs" height="40" alt="csharp logo"  />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,cs,py,java,kotlin" height="40" alt="Frontend & Backend languages" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=java" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=kotlin" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=visualstudio" height="40" alt="visualstudio logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=eclipse" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=idea" height="40" alt="neovim logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" height="40" alt="pycharm logo"  />
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,idea,pycharm,eclipse" height="40" alt="Development Environments" />
 </div>
 
-###
+<br />
 
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=EdvardCode&theme=bear&show_icons=true&hide_border=true&count_private=true&locale=ru">
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=EdvardCode&theme=bear&show_icons=true&hide_border=true&count_private=true&locale=ru" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=EdvardCode&theme=bear&hide_border=true&locale=ru" alt="GitHub Streak" />
+</div>
 
-# Hi, I'm EdvardCode 👋
-**Frontend Developer | HTML • CSS • JavaScript**
+<br />
 
-- 💻 Building clean and functional web interfaces.
-- 🎮 Minecraft enthusiast & streamer 
-- 🌱 Currently leveling up my web development skills.
-- 📫 Feel free to reach out or check out my projects below!
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EdvardCode&layout=compact&theme=bear&hide_border=true&locale=ru" alt="Top Languages" />
+</div>
 
-  
-  [!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://donatex.gg/donate/edvardcode)
+---
+
+### About Me
+
+**Frontend Developer | HTML • CSS • JavaScript • Node.js**
+
+- 💻 Building clean, functional, and interactive web interfaces.
+- 🎮 Minecraft enthusiast & streamer (Cloudix server, often streaming with kezy).
+- 🌱 Currently leveling up my web development and Node.js skills.
+- 📫 Feel free to reach out or check out my projects below.
+
+---
+
+<div align="center">
+  <a href="https://donatex.gg/donate/edvardcode" target="_blank">
+    <img src="https://img.shields.io/badge/Support_Me-DonateX-FF5F5F?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Donate" />
+  </a>
+</div>
