@@ -10,16 +10,6 @@
 
 ---
 
-## About Me
-
-- **Currently building:** Modern web applications with clean architecture
-- **Learning:** Advanced Node.js, TypeScript patterns, and system design
-- **Ask me about:** Frontend development, JavaScript, CSS tricks, or Minecraft
-- **Fun fact:** Minecraft enthusiast & streamer — you might catch me live on Cloudix with kezy!
-- **Reach me:** Feel free to explore my projects or drop a message below
-
----
-
 ## Tech Stack
 
 ### Languages
@@ -114,6 +104,8 @@ const edvardCode = {
 
 ---
 
-<div align="right">
-  <sub>Last updated: November 2026</sub>
+<div align="center">
+  <img src="assets/footer-anim.svg" alt="Decorative animation" width="800" />
 </div>
+
+---
